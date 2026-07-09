@@ -1,0 +1,19 @@
+{
+  "name": "api-wilayah-indo",
+  "version": "1.0.0",
+  "description": "Static JSON API for Indonesian administrative regions (provinces, regencies, districts, villages), generated from CSV and served via GitHub Pages.",
+  "private": true,
+  "scripts": {
+    "build": "node index.js",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "author": "Muhammad Alief",
+  "license": "ISC",
+  "devDependencies": {
+    "gh-pages": "^6.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/muhammadalief19/api-wilayah-indo.git"
+  }
+}
